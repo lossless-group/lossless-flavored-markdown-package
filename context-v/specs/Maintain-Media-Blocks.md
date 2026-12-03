@@ -53,7 +53,7 @@ start: 1:30
 ## Rules
 
 1. **The link wins.** `type` is used only for a direct link that doesn't end in a known file name. It never changes a YouTube video into something else.
-2. **There is no `source` line.** The link already says it, and two answers can disagree.
+2. **No line names the site.** The link already says it, and two answers can disagree. A `source` line pointing to a canonical file is proposed: see `One-Canonical-File-Per-Source` in content-farm's issues.
 3. **`type` has two values.** Podcast, talk and interview describe content, not the player. They belong in the transcript's frontmatter.
 4. **Unknown lines are ignored.** An unknown `type` counts as none.
 5. **Only `http` and `https` links play.**
