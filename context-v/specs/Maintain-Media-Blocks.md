@@ -37,9 +37,9 @@ The block belongs to LFM, not to Stenographer. Sites must not depend on an Obsid
 url: https://youtu.be/NnTvZWp5Q7o
 title: A talk worth quoting
 by: Some Channel
-transcript: [[A talk worth quoting]]
 start: 1:30
 ```
+Source: [[A talk worth quoting]]
 ````
 
 | Line | Needed? | Meaning |
@@ -47,13 +47,13 @@ start: 1:30
 | `url` | Yes | The video, podcast or recording. A bare link on its own line also counts |
 | `type` | No | `audio` or `video` |
 | `title`, `by` | No | Caption text |
-| `transcript` | No | A wikilink to the transcript |
+| `transcript` | No | Written by Stenographer 0.3.0 only. Still read |
 | `start` | No | `90`, `1:30`, `1:02:03` or `1m30s` |
 
 ## Rules
 
 1. **The link wins.** `type` is used only for a direct link that doesn't end in a known file name. It never changes a YouTube video into something else.
-2. **No line names the site.** The link already says it, and two answers can disagree. A `source` line pointing to a canonical file is proposed: see `One-Canonical-File-Per-Source` in content-farm's issues.
+2. **No line names the site.** The link already says it, and two answers can disagree. The `Source` line below the block is ordinary text with a wikilink, so Obsidian tracks it. See `One-Canonical-File-Per-Source` in content-farm's issues.
 3. **`type` has two values.** Podcast, talk and interview describe content, not the player. They belong in the transcript's frontmatter.
 4. **Unknown lines are ignored.** An unknown `type` counts as none.
 5. **Only `http` and `https` links play.**
